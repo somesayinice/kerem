@@ -1,0 +1,1 @@
+globalThis.KEREM_CONFIG = {};
